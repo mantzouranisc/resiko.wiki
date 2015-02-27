@@ -1,3 +1,3 @@
-# Welcome to the treehouse wiki!
+# Welcome to the resiko wiki!
 
 This is a baby project!
